@@ -1,0 +1,7 @@
+C:\Users\Artem\Desktop\копирование\ЗИ\ProtectedInformationLb2\structura\structura\bin\Debug\structura.exe.config
+C:\Users\Artem\Desktop\копирование\ЗИ\ProtectedInformationLb2\structura\structura\bin\Debug\structura.exe
+C:\Users\Artem\Desktop\копирование\ЗИ\ProtectedInformationLb2\structura\structura\bin\Debug\structura.pdb
+C:\Users\Artem\Desktop\копирование\ЗИ\ProtectedInformationLb2\structura\structura\obj\Debug\structura.csproj.AssemblyReference.cache
+C:\Users\Artem\Desktop\копирование\ЗИ\ProtectedInformationLb2\structura\structura\obj\Debug\structura.csproj.CoreCompileInputs.cache
+C:\Users\Artem\Desktop\копирование\ЗИ\ProtectedInformationLb2\structura\structura\obj\Debug\structura.exe
+C:\Users\Artem\Desktop\копирование\ЗИ\ProtectedInformationLb2\structura\structura\obj\Debug\structura.pdb
